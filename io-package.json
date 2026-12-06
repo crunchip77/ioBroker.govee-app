@@ -1,8 +1,12 @@
 {
   "common": {
     "name": "govee-app",
-    "version": "0.0.12",
+    "version": "0.0.13",
     "news": {
+      "0.0.13": {
+        "en": "Retry app2 login on 504/timeout, skip IoT key without token, community-api fallback",
+        "de": "App2-Login bei 504/Timeout erneut versuchen, IoT-Key nur mit Token, Community-API-Fallback"
+      },
       "0.0.12": {
         "en": "Fix invalid jsonConfig: add missing root type so the settings form renders again",
         "de": "Ungültige jsonConfig behoben: fehlenden Root-Typ ergänzt, damit das Einstellungsformular wieder angezeigt wird",
