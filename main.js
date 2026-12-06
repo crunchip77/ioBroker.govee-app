@@ -118,7 +118,7 @@ class GoveeApp extends utils.Adapter {
       }
       const json = Buffer.from(payload.replace(/-/g, "+").replace(/_/g, "/"), "base64").toString("utf8");
       return JSON.parse(json);
-    } catch (e) {
+    } catch {
       return null;
     }
   }
